@@ -1,0 +1,13 @@
+{
+  "width": 51072,
+  "height": 34368,
+  "max_dzi_level": 16,
+  "last_completed_level": 16,
+  "completed_tiles": 9103,
+  "total_tiles": 9103,
+  "jpeg_quality": 72,
+  "tile_size": 512,
+  "super_tile_size": 2048,
+  "encode_workers": 4,
+  "jpeg_subsampling": 2
+}

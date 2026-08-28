@@ -1,0 +1,15 @@
+{
+  "gallery_id": "gallery-097",
+  "source_name": "wartin.svs",
+  "source_format": "SVS",
+  "width": 51072,
+  "height": 34368,
+  "total_tiles": 9103,
+  "completed_tiles": 9103,
+  "has_label": false,
+  "jpeg_quality": 72,
+  "jpeg_subsampling": 2,
+  "tile_size": 512,
+  "super_tile_size": 2048,
+  "encode_workers": 4
+}

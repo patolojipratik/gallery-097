@@ -1,0 +1,42 @@
+{
+  "gallery_id": "gallery-097",
+  "source_format": "SVS",
+  "source_dimensions": [
+    51072,
+    34368
+  ],
+  "source_levels": [
+    [
+      51072,
+      34368
+    ],
+    [
+      12768,
+      8592
+    ],
+    [
+      3192,
+      2148
+    ],
+    [
+      798,
+      537
+    ],
+    [
+      200,
+      135
+    ],
+    [
+      50,
+      34
+    ]
+  ],
+  "objective_power": "4",
+  "mpp_x": "2.9300000000000002",
+  "has_label": false,
+  "jpeg_quality": 72,
+  "jpeg_subsampling": 2,
+  "tile_size": 512,
+  "super_tile_size": 2048,
+  "encode_workers": 4
+}
